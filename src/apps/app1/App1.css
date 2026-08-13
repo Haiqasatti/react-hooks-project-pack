@@ -1,0 +1,91 @@
+.app1 {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.app1 h2 {
+  font-size: 1.4rem;
+  color: #222;
+  text-align: center;
+}
+
+.app1-subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background-color: #fafbfc;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 0.75rem;
+}
+
+.count-display {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2d6cdf;
+  margin-bottom: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.button-row button {
+  padding: 0.55rem 1rem;
+  background-color: #2d6cdf;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.button-row button:hover:not(:disabled) {
+  background-color: #1e56c2;
+}
+
+.button-row button:disabled {
+  background-color: #b7c6e0;
+  cursor: not-allowed;
+}
+
+.card input[type='text'] {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.card input[type='text']:focus {
+  outline: none;
+  border-color: #2d6cdf;
+  box-shadow: 0 0 0 2px rgba(45, 108, 223, 0.15);
+}
+
+@media (max-width: 480px) {
+  .count-display {
+    font-size: 2rem;
+  }
+
+  .button-row button {
+    flex: 1 1 auto;
+  }
+}

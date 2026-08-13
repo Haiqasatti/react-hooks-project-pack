@@ -1,0 +1,175 @@
+.page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(160deg, #eef2ff 0%, #f4f6f8 45%, #fff7ee 100%);
+  padding: 2.5rem 0;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.header-eyebrow {
+  display: inline-block;
+  background: linear-gradient(135deg, #6a5cff, #2d6cdf);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.app-header p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.app-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem;
+}
+
+.app-menu-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.1rem 1.2rem;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  border: 1px solid #e6e6ef;
+  border-radius: 14px;
+  text-align: left;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.app-menu-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #6a5cff, #2d6cdf, #ff9a4d);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.app-menu-button:not(:disabled):hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(45, 40, 130, 0.12);
+  border-color: transparent;
+}
+
+.app-menu-button:not(:disabled):hover::before {
+  transform: scaleX(1);
+}
+
+.app-menu-button:disabled {
+  color: #999;
+  background-color: #f3f3f6;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.menu-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  background: linear-gradient(135deg, #eef1ff, #fff2e6);
+  border-radius: 12px;
+}
+
+.menu-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.menu-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+.menu-tag {
+  font-size: 0.72rem;
+  color: #888;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #999;
+  background-color: #e9e9ee;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+}
+
+.app-view {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.back-button {
+  margin-bottom: 1.25rem;
+  padding: 0.55rem 1.1rem;
+  background-color: #eef2f7;
+  color: #333;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.back-button:hover {
+  background-color: #e0e6ed;
+  transform: translateX(-2px);
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 1.5rem 0;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .app-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .app-view {
+    padding: 1.25rem;
+  }
+}

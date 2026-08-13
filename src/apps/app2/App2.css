@@ -1,0 +1,41 @@
+.app2 {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.app2 h2 {
+  font-size: 1.4rem;
+  color: #222;
+}
+
+.app2-subtitle {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.clock-card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 2rem 1rem;
+}
+
+.clock-display {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #4ade80;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@media (max-width: 480px) {
+  .clock-display {
+    font-size: 2.2rem;
+  }
+
+  .clock-card {
+    padding: 1.5rem 0.75rem;
+  }
+}
